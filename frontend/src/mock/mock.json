@@ -1,0 +1,49 @@
+{
+  "resumen": "Contrato de alquiler de vivienda por 5 años con renta de 950 €/mes. Incluye varias condiciones que perjudican al inquilino, sobre todo en fianza y penalizaciones.",
+  "puntuacion_riesgo": 72,
+  "nivel_global": "alto",
+  "clausulas": [
+    {
+      "color": "rojo",
+      "titulo": "Penalización por irte antes de tiempo",
+      "fragmento_original": "En caso de desistimiento anticipado, el arrendatario abonará la totalidad de las rentas pendientes hasta la finalización del contrato.",
+      "explicacion": "Si te vas antes de los 5 años, tendrías que pagar todos los meses que faltan. Esto suele considerarse abusivo, porque la ley permite irte pasados 6 meses avisando con 30 días.",
+      "email_negociacion": "Hola, antes de firmar me gustaría modificar la cláusula de desistimiento anticipado. Propongo que se aplique lo previsto en la ley: preaviso de 30 días tras los primeros 6 meses, con una indemnización máxima de una mensualidad por año restante. Quedo atento, gracias."
+    },
+    {
+      "color": "rojo",
+      "titulo": "Fianza de 3 meses",
+      "fragmento_original": "El arrendatario entregará en concepto de fianza el importe de tres mensualidades de renta.",
+      "explicacion": "La fianza legal en vivienda es de 1 mes. Te piden el triple.",
+      "email_negociacion": "Hola, la fianza legal para vivienda habitual es de una mensualidad. ¿Podemos ajustar esa cláusula a 1 mes? Si se desea una garantía adicional, estoy abierto a hablar de otras fórmulas. Gracias."
+    },
+    {
+      "color": "amarillo",
+      "titulo": "Subida de renta anual",
+      "fragmento_original": "La renta se actualizará cada año según el índice que determine el arrendador.",
+      "explicacion": "No dice qué índice se usará. Conviene que quede fijado, porque si no la subida podría ser arbitraria.",
+      "email_negociacion": "Hola, ¿podríamos concretar en el contrato el índice de actualización anual de la renta (por ejemplo, el índice oficial vigente) para que ambas partes tengamos claridad? Gracias."
+    },
+    {
+      "color": "amarillo",
+      "titulo": "Gastos de comunidad a tu cargo",
+      "fragmento_original": "Serán de cuenta del arrendatario los gastos de comunidad y derramas.",
+      "explicacion": "Los gastos corrientes de comunidad pueden pasarse al inquilino, pero las derramas (obras grandes) normalmente no deberían serlo.",
+      "email_negociacion": "Hola, me parece bien asumir la comunidad ordinaria, pero me gustaría que las derramas por obras extraordinarias quedaran a cargo del propietario. ¿Podemos reflejarlo en el contrato? Gracias."
+    },
+    {
+      "color": "verde",
+      "titulo": "Duración de 5 años",
+      "fragmento_original": "La duración del contrato será de cinco años.",
+      "explicacion": "Cumple con la duración mínima legal y te da estabilidad.",
+      "email_negociacion": ""
+    },
+    {
+      "color": "verde",
+      "titulo": "Renta fija mensual clara",
+      "fragmento_original": "La renta mensual será de 950 euros, pagadera por transferencia en los primeros 5 días de cada mes.",
+      "explicacion": "Importe, forma y plazo de pago están claros y no hay costes ocultos.",
+      "email_negociacion": ""
+    }
+  ]
+}

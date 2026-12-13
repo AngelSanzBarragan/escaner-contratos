@@ -1,0 +1,36 @@
+.contenedor { max-width: 640px; margin: 0 auto; padding: 24px 16px 64px; }
+h1 { font-size: 1.5rem; text-align: center; }
+.medidor { text-align: center; }
+.nivel { font-weight: 700; text-transform: uppercase; margin: 0; }
+.resumen { text-align: center; color: #5b6168; margin: 16px 0 28px; }
+
+.card { background: #fff; border-radius: 12px; padding: 16px; margin-bottom: 14px; border-left: 6px solid; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+.card-rojo { border-color: #e5484d; }
+.card-amarillo { border-color: #f5a524; }
+.card-verde { border-color: #30a46c; }
+.card h3 { margin: 8px 0 6px; font-size: 1.05rem; }
+.card p { margin: 0 0 10px; line-height: 1.5; }
+
+.etiqueta { font-size: .75rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; color: #fff; }
+.etiqueta-rojo { background: #e5484d; }
+.etiqueta-amarillo { background: #f5a524; }
+.etiqueta-verde { background: #30a46c; }
+
+.link { background: none; border: none; color: #3b6fd4; cursor: pointer; padding: 0; font-size: .9rem; }
+blockquote { margin: 10px 0 0; padding: 10px 12px; background: #f1f3f5; border-radius: 8px; font-size: .9rem; color: #454b52; }
+.btn-copiar { display: block; margin-top: 12px; padding: 8px 14px; border: none; border-radius: 8px; background: #1c2024; color: #fff; cursor: pointer; }
+
+.zona { border: 2px dashed #b9c0c8; border-radius: 16px; padding: 48px 20px; text-align: center; background: #fff; cursor: pointer; transition: border-color .2s, background .2s; }
+.zona:hover, .zona-activa { border-color: #3b6fd4; background: #f3f7ff; }
+.zona-titulo { font-size: 1.2rem; font-weight: 700; margin: 0 0 6px; }
+.zona p { margin: 4px 0; }
+.zona-ayuda { color: #5b6168; font-size: .9rem; }
+.subida { text-align: center; }
+.subida .link { margin-top: 18px; }
+
+.analizando { text-align: center; padding: 56px 0; }
+.spinner { width: 48px; height: 48px; margin: 0 auto 20px; border: 5px solid #e6e8eb; border-top-color: #3b6fd4; border-radius: 50%; animation: giro 1s linear infinite; }
+@keyframes giro { to { transform: rotate(360deg); } }
+
+.error { text-align: center; background: #fff; border-left: 6px solid #e5484d; border-radius: 12px; padding: 20px; }
+.error .btn-copiar { margin: 12px auto 0; }
