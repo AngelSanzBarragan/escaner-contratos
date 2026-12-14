@@ -1,12 +1,12 @@
 import { useState } from 'react';
-import datos from './mock/mock.json';
+import datosMock from './mock/mock.json';
 import MedidorRiesgo from './components/MedidorRiesgo';
 import ClausulaCard from './components/ClausulaCard';
 import Subida from './components/Subida';
 import Analizando from './components/Analizando';
 import './App.css';
 
-const API_URL = 'http://localhost:3000/analizar';
+const API_BASE = 'https://escaner-contratos-api.onrender.com';
 const ORDEN = { rojo: 0, amarillo: 1, verde: 2 };
 const MAX_MB = 10;
 
@@ -28,19 +28,25 @@ export default function App() {
     try {
       const formData = new FormData();
       formData.append('documento', archivo);
-      const res = await fetch(API_URL, { method: 'POST', body: formData });
-      if (!res.ok) throw new Error('respuesta no válida');
-      setResultado(await res.json());
+      const res = await fetch(`${API_BASE}/analizar`, { method: 'POST', body: formData });
+      const data = await res.json();
+      if (!res.ok) throw new Error(data.error || 'Error al analizar el documento.');
+      setResultado(data);
       setPantalla('resultado');
-    } catch {
-      fallo('No se pudo analizar el documento. Comprueba que el servidor está encendido e inténtalo de nuevo.');
+    } catch (err) {
+      fallo(err.message || 'No se pudo conectar con el servidor. Inténtalo de nuevo en unos segundos.');
     }
   };
 
   const verDemo = async () => {
     setPantalla('analizando');
-    await new Promise((r) => setTimeout(r, 1800));
-    setResultado(datos);
+    try {
+      const res = await fetch(`${API_BASE}/ejemplo`);
+      if (!res.ok) throw new Error();
+      setResultado(await res.json());
+    } catch {
+      setResultado(datosMock);
+    }
     setPantalla('resultado');
   };
 
